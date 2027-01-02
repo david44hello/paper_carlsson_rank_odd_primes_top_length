@@ -1,0 +1,9 @@
+paper_label	paper_section	lean_decl	status	notes
+Lemma 8.1 (cub:count:connected)	8.1	CarlssonTopLength.Paper.lemma_8_1_cubic_count_connected	PROVED	Pure algebra over any field K; zero external axioms
+Theorem 8.2 (cub:count:main)	8.1	CarlssonTopLength.Paper.theorem_8_2_cubic_separation	PROVED	Abstract headline theorem: sharp cubic separation over F_3; zero external axioms
+Remark 8.1 (sharpness)	8.1	CarlssonTopLength.Paper.remark_8_1_sharpness	PROVED	Explicit 9-point witness (1, x, y) in F_3^3 attaining |S| = 9 = 3*3
+Lemma 5.1 (five:quad:small, dim bound)	5.1	CarlssonTopLength.Paper.lemma_5_1_five_quad_small	PROVED	Dimension lower bound 2^(l+1) <= dim M(alpha) + 2^(l+1-k_0); surjection clause used internally in Lemma 5.2
+Lemma 5.2 (five:quad:lift)	5.1	CarlssonTopLength.Paper.lemma_5_2_five_quad_lift	PROVED	Isotropic 3-space lift under dim M(tau) < 2^(l+2); zero external axioms
+Theorem 6.1 (volf:classify:main)	6.1	CarlssonTopLength.Paper.theorem_6_1_classify_two_volumes	PROVED	Unique sum of two volume forms for dim M(tau) < 2^(s+1), b >= 6, no isotropic 3-space; zero external axioms
+Theorem 9.1 (pen:pencil:volume)	9.1	CarlssonTopLength.Paper.theorem_9_1_pencil_contains_volume	PROVED	Abstract headline theorem: decomposable volume form in a pencil with dim N < 2^(s+1); zero external axioms
+Sections 3-4, 5.2-5.5, 6.2-6.4, 7, 8.2-8.3, 9.2-9.3, 10-34	Parts I-III	-	NOT_FORMALIZED	Topological cochain/transfer/sign-homology/Part III results not formalized
